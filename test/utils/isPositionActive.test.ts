@@ -10,6 +10,7 @@ describe('Check is position active', () => {
     it('should return false for wrong pair', () => {
         expect(isPositionActive(wethAddress, wethAddress, 1)).toBe(false);
         expect(isPositionActive(lakeAddress, wethAddress, 1)).toBe(false);
+        expect(isPositionActive(lakeAddress, lakeAddress, 1)).toBe(false);
     });
 
     it('should return false for position without liquidity', () => {

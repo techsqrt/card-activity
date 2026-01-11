@@ -8,7 +8,7 @@ export const isPositionActive = (
     const { lakeAddress, getPool } = useConfig();
     return (
         !!getPool(tokenA, tokenB) &&
-        (tokenA === lakeAddress || tokenB === lakeAddress) &&
+        (tokenA !== tokenB && tokenB === lakeAddress) &&
         liquidity > 0
     );
 };
